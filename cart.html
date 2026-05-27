@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4wear — Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">4wears</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="cart-icon-wrap" href="cart.html">
+              <i class="bi bi-bag" style="font-size:1.25rem;"></i>
+              <span id="cart-count" style="display:none;">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <p class="section-eyebrow">Your Selection</p>
+    <h1 class="section-title">Shopping Cart</h1>
+  </section>
+
+  <!-- ===== CART SECTION ===== -->
+  <section class="py-5">
+    <div class="container py-3">
+
+      <!-- Empty cart message -->
+      <div id="cart-empty" class="cart-empty" style="display:none;">
+        <div><i class="bi bi-bag"></i></div>
+        <h3>Your cart is empty</h3>
+        <p class="text-muted mb-4" style="font-size:0.9rem;">You haven't added anything yet. Explore our collection.</p>
+        <a href="shop.html" class="btn-accent">Browse the Shop</a>
+      </div>
+
+      <!-- Cart content -->
+      <div id="cart-summary-section">
+        <div class="row g-5">
+
+          <!-- Cart Items Table -->
+          <div class="col-12 col-lg-8">
+            <table class="w-100 cart-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Qty</th>
+                  <th class="text-end">Price</th>
+                  <th class="text-end">Total</th>
+                </tr>
+              </thead>
+              <tbody id="cart-items">
+                <!-- Rows injected by script.js -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="col-12 col-lg-4">
+            <div class="order-summary">
+              <h4>Order Summary</h4>
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="order-subtotal">Rs 0</span>
+              </div>
+              <div class="summary-row">
+                <span>Shipping</span>
+                <span style="color:var(--accent); font-size:0.8rem; font-weight:500;">Complimentary</span>
+              </div>
+              <div class="summary-row">
+                <span>Duties &amp; Taxes</span>
+                <span style="font-size:0.8rem;">Calculated at checkout</span>
+              </div>
+              <div class="summary-total">
+                <span>Total</span>
+                <span class="total-price" id="order-total">Rs 0</span>
+              </div>
+              <button class="btn-accent w-100" id="checkout-btn">Proceed to Checkout</button>
+              <div class="text-center mt-3">
+                <a href="shop.html" style="font-size:0.8rem; color:var(--muted); text-decoration:underline;">Continue Shopping</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-12 col-md-4">
+          <div class="brand">4wears</div>
+          <p style="font-size:0.85rem; line-height:1.9;">Curated fashion for those who understand that style is a quiet statement.</p>
+          <div class="social-icons mt-3">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Youtube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Shop</h6>
+          <a href="shop.html">Men</a>
+          <a href="shop.html">Women</a>
+          <a href="shop.html">Kids</a>
+          <a href="shop.html">New Arrivals</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Company</h6>
+          <a href="about.html">Our Story</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Support</h6>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Size Guide</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 4wears. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4wear— Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">4wears</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="cart-icon-wrap" href="cart.html">
+              <i class="bi bi-bag" style="font-size:1.25rem;"></i>
+              <span id="cart-count" style="display:none;">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center;">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">New Collection 2026</p>
+      <h1>Dressed to<br><em>Impress</em></h1>
+      <p>Curated fashion for those who understand that style is not just clothing . It is a quiet statement about who you are.</p>
+      <a href="shop.html" class="btn-accent">Shop Now &nbsp; →</a>
+    </div>
+  </section>
+
+  <section class="py-5 mt-2">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Handpicked</p>
+        <h2 class="section-title">Featured Pieces</h2>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://th.bing.com/th/id/OIP.56Uh0l9e8thacDVex4eQ8gHaHa?w=196&h=196&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Classic Wool Overcoat" loading="lazy" />
+              <span class="category-badge">Men</span>
+            </div>
+            <div class="card-body">
+              <h5>Classic Wool Overcoat</h5>
+              <p class="price">Rs 8000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'m1', name:'Classic Wool Overcoat', category:'Men', price:8000, image:'https://th.bing.com/th/id/OIP.56Uh0l9e8thacDVex4eQ8gHaHa?w=196&h=196&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://a.1stdibscdn.com/archivesE/upload/1121189/v_216694321706177153830/21669432_datamatics.jpg?disable=upscale&auto=webp&quality=60&width=960" alt="Silk Slip Dress" loading="lazy" />
+              <span class="category-badge">Women</span>
+            </div>
+            <div class="card-body">
+              <h5>Silk Slip Dress</h5>
+              <p class="price">Rs 6000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'w1', name:'Silk Slip Dress', category:'Women', price:6000, image:'https://a.1stdibscdn.com/archivesE/upload/1121189/v_216694321706177153830/21669432_datamatics.jpg?disable=upscale&auto=webp&quality=60&width=960'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://thf.bing.com/th/id/OIP.fpTmi5TFzBypy46Bw6BxzgHaHa?w=168&h=180&c=7&r=0&o=7&cb=thfc1falcon&dpr=1.5&pid=1.7&rm=3" alt="Cotton Knit Sweater" loading="lazy" />
+              <span class="category-badge">Kids</span>
+            </div>
+            <div class="card-body">
+              <h5>Cotton Knit Sweater</h5>
+              <p class="price">Rs 2000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'k1', name:'Cotton Knit Sweater', category:'Kids', price:2000, image:'https://thf.bing.com/th/id/OIP.fpTmi5TFzBypy46Bw6BxzgHaHa?w=168&h=180&c=7&r=0&o=7&cb=thfc1falcon&dpr=1.5&pid=1.7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80" alt="Oversized Blazer" loading="lazy" />
+              <span class="category-badge">Women</span>
+            </div>
+            <div class="card-body">
+              <h5>Oversized Blazer</h5>
+              <p class="price">Rs 1000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'w2', name:'Oversized Blazer', category:'Women', price:1000, image:'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="text-center mt-5">
+        <a href="shop.html" class="btn-dark-outline">View All Products &nbsp; →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" style="background:rgba(245,240,232,0.5);">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Explore</p>
+        <h2 class="section-title">Shop by Category</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <a href="shop.html" class="category-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.gLHT5wdw9oHRXg5qk8XWcgHaFj?r=0&w=700&h=525&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Men" loading="lazy" />
+            <div class="overlay"></div>
+            <div class="label">
+              <h3>Men</h3>
+              <p>48 pieces</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-md-4">
+          <a href="shop.html" class="category-card">
+            <img src="https://tse1.explicit.bing.net/th/id/OIP.02sn2rqoManMQnPv-KW7kQHaHa?r=0&pid=ImgDet&w=199&h=199&c=7&dpr=1.5&o=7&rm=3" alt="Women" loading="lazy" />
+            <div class="overlay"></div>
+            <div class="label">
+              <h3>Women</h3>
+              <p>64 pieces</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-md-4">
+          <a href="shop.html" class="category-card">
+            <img src="https://th.bing.com/th/id/OIP.MAcbGJRabknKwhCVvFwzcQHaHa?w=195&h=195&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Kids" loading="lazy" />
+            <div class="overlay"></div>
+            <div class="label">
+              <h3>Kids</h3>
+              <p>32 pieces</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Reviews</p>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"Vogue Vault has completely transformed my wardrobe. The quality is extraordinary — every piece feels considered and precise."</blockquote>
+            <div class="author">Hajra</div>
+            <div class="location">Lahore</div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"I've been looking for a brand that understands restraint without sacrificing personality. This is it."</blockquote>
+            <div class="author">Fajar </div>
+            <div class="location">Karachi</div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"The linen suit I ordered exceeded every expectation. Packaging, fabric, fit — all immaculate."</blockquote>
+            <div class="author">Sher bano</div>
+            <div class="location">Multan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter-section">
+    <div class="container">
+      <p class="section-eyebrow">Stay in the Loop</p>
+      <h2 class="section-title">The Edit — Our Weekly Newsletter</h2>
+      <p>Early access to new collections, styling notes, and the occasional behind-the-scenes look at what we're crafting next.</p>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" class="btn-accent">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-12 col-md-4">
+          <div class="brand">4wears</div>
+          <p style="font-size:0.85rem; line-height:1.9;">Curated fashion for those who understand that style is a quiet statement.</p>
+          <div class="social-icons mt-3">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Youtube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Shop</h6>
+          <a href="shop.html">Men</a>
+          <a href="shop.html">Women</a>
+          <a href="shop.html">Kids</a>
+          <a href="shop.html">New Arrivals</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Company</h6>
+          <a href="about.html">Our Story</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Support</h6>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Size Guide</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 4wears. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="toast"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

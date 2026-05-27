@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4wear — Contact</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">4wear</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="cart-icon-wrap" href="cart.html">
+              <i class="bi bi-bag" style="font-size:1.25rem;"></i>
+              <span id="cart-count" style="display:none;">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <p class="section-eyebrow">Get in Touch</p>
+    <h1 class="section-title">Contact Us</h1>
+    <p class="text-muted" style="font-size:0.9rem;">A question, a collaboration, or just a conversation. We'd love to hear from you.</p>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="row g-5">
+
+        <!-- ===== CONTACT FORM ===== -->
+        <div class="col-12 col-lg-7">
+          <h2 class="section-title mb-4">Send a Message</h2>
+          <form id="contact-form" novalidate>
+            <div class="row g-4">
+              <div class="col-12 col-sm-6">
+                <label class="contact-label" for="name">Your Name</label>
+                <input type="text" id="name" class="contact-input" placeholder="Sehar Munawar" />
+                <div class="error-msg" id="name-error"></div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <label class="contact-label" for="email">Email Address</label>
+                <input type="email" id="email" class="contact-input" placeholder="sehar@example.com" />
+                <div class="error-msg" id="email-error"></div>
+              </div>
+              <div class="col-12">
+                <label class="contact-label" for="subject">Subject</label>
+                <input type="text" id="subject" class="contact-input" placeholder="Order enquiry, collaboration..." />
+                <div class="error-msg" id="subject-error"></div>
+              </div>
+              <div class="col-12">
+                <label class="contact-label" for="message">Message</label>
+                <textarea id="message" class="contact-input" rows="6" placeholder="Tell us how we can help..."></textarea>
+                <div class="error-msg" id="message-error"></div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-accent">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- ===== CONTACT INFO ===== -->
+        <div class="col-12 col-lg-5">
+          <h2 class="section-title mb-4">Find Us</h2>
+
+          <div class="d-flex gap-3 mb-4">
+            <i class="bi bi-geo-alt contact-info-icon"></i>
+            <div>
+              <div style="font-weight:500; font-size:0.9rem; margin-bottom:0.3rem;">Studio Address</div>
+              <div class="text-muted" style="font-size:0.85rem; line-height:1.8;">Office #12, 2nd Floor, Fashion Plaza<br>MM Alam Road, Gulberg III<br>Lahore</div>
+            </div>
+          </div>
+
+          <div class="d-flex gap-3 mb-4">
+            <i class="bi bi-envelope contact-info-icon"></i>
+            <div>
+              <div style="font-weight:500; font-size:0.9rem; margin-bottom:0.3rem;">Email</div>
+              <a href="mailto:hello@4wear.com" class="text-muted" style="font-size:0.85rem; text-decoration:none;">hello@4wear.com</a>
+            </div>
+          </div>
+
+          <div class="d-flex gap-3 mb-5">
+            <i class="bi bi-telephone contact-info-icon"></i>
+            <div>
+              <div style="font-weight:500; font-size:0.9rem; margin-bottom:0.3rem;">Phone</div>
+              <a href="tel:+39055123456" class="text-muted" style="font-size:0.85rem; text-decoration:none;">+39 055 123 456</a>
+            </div>
+          </div>
+
+          <!-- Social -->
+          <div style="margin-bottom:1.5rem;">
+            <p style="font-size:0.65rem; font-weight:600; letter-spacing:0.25em; text-transform:uppercase; color:var(--muted); margin-bottom:0.75rem;">Follow Along</p>
+            <div class="social-icons" style="display:flex;">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <!-- Google Map -->
+          <div style="border:1px solid var(--border); overflow:hidden;">
+            <iframe
+  title="4 Wears Location"
+  src="https://www.google.com/maps?q=Lahore,Pakistan&output=embed"
+  width="100%"
+  height="220"
+  style="border:0; display:block;"
+  allowfullscreen
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-12 col-md-4">
+          <div class="brand">4wear</div>
+          <p style="font-size:0.85rem; line-height:1.9;">Curated fashion for those who understand that style is a quiet statement.</p>
+          <div class="social-icons mt-3">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Youtube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Shop</h6>
+          <a href="shop.html">Men</a>
+          <a href="shop.html">Women</a>
+          <a href="shop.html">Kids</a>
+          <a href="shop.html">New Arrivals</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Company</h6>
+          <a href="about.html">Our Story</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Support</h6>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Size Guide</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 4wear. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

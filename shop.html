@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4wear — Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">4wears</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="cart-icon-wrap" href="cart.html">
+              <i class="bi bi-bag" style="font-size:1.25rem;"></i>
+              <span id="cart-count" style="display:none;">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <p class="section-eyebrow">Collection</p>
+    <h1 class="section-title">The Shop</h1>
+    <p class="text-muted" style="font-size:0.9rem;">Considered clothing for the discerning individual.</p>
+  </section>
+
+  <section class="py-5">
+    <div class="container py-3">
+
+      <div class="d-flex align-items-center gap-2 mb-4 flex-wrap">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Men">Men</button>
+        <button class="filter-btn" data-filter="Women">Women</button>
+        <button class="filter-btn" data-filter="Kids">Kids</button>
+        <span class="ms-auto text-muted" style="font-size:0.85rem;" id="item-count">12 items</span>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Men">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://th.bing.com/th/id/OIP.56Uh0l9e8thacDVex4eQ8gHaHa?w=196&h=196&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Classic Wool Overcoat" loading="lazy" />
+              <span class="category-badge">Men</span>
+            </div>
+            <div class="card-body">
+              <h5>Classic Wool Overcoat</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Timeless tailored overcoat in premium merino wool blend.</p>
+              <p class="price">Rs 8000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'m1', name:'Classic Wool Overcoat', category:'Men', price:8000, image:'https://th.bing.com/th/id/OIP.56Uh0l9e8thacDVex4eQ8gHaHa?w=196&h=196&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Men">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80" alt="Tailored Linen Suit" loading="lazy" />
+              <span class="category-badge">Men</span>
+            </div>
+            <div class="card-body">
+              <h5>Tailored Linen Suit</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Refined linen suiting for the modern gentleman.</p>
+              <p class="price">Rs 1,26,000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'m2', name:'Tailored Linen Suit', category:'Men', price:126000, image:'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Men">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://media1.popsugar-assets.com/files/thumbor/TqW7D1RmIvvadgOIKBkZQcJ0_xM=/fit-in/1040x1386/filters:format_auto():upscale()/2020/01/19/221/n/1922564/2f2f775af7177328_lauren.jpg" alt="Cashmere Turtleneck" loading="lazy" />
+              <span class="category-badge">Men</span>
+            </div>
+            <div class="card-body">
+              <h5>Cashmere Turtleneck</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Luxuriously soft cashmere in a classic turtleneck form.</p>
+              <p class="price">Rs 5000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'m3', name:'Cashmere Turtleneck', category:'Men', price:5000, image:'https://media1.popsugar-assets.com/files/thumbor/TqW7D1RmIvvadgOIKBkZQcJ0_xM=/fit-in/1040x1386/filters:format_auto():upscale()/2020/01/19/221/n/1922564/2f2f775af7177328_lauren.jpg'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Men">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.j1W4X9Nb3SKXbJfdQUQoTwAAAA?w=256&h=341&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pleated Trousers" loading="lazy" />
+              <span class="category-badge">Men</span>
+            </div>
+            <div class="card-body">
+              <h5>Pleated Trousers</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Elegant pleated trousers with a relaxed silhouette.</p>
+              <p class="price">Rs 3000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'m4', name:'Pleated Trousers', category:'Men', price:3000, image:'https://tse2.mm.bing.net/th/id/OIP.j1W4X9Nb3SKXbJfdQUQoTwAAAA?w=256&h=341&rs=1&pid=ImgDetMain&o=7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Women">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://a.1stdibscdn.com/archivesE/upload/1121189/v_216694321706177153830/21669432_datamatics.jpg?disable=upscale&auto=webp&quality=60&width=960" alt="Silk Slip Dress" loading="lazy" />
+              <span class="category-badge">Women</span>
+            </div>
+            <div class="card-body">
+              <h5>Silk Slip Dress</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Effortlessly elegant bias-cut silk in fluid draping.</p>
+              <p class="price">Rs 6000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'w1', name:'Silk Slip Dress', category:'Women', price:6000, image:'https://a.1stdibscdn.com/archivesE/upload/1121189/v_216694321706177153830/21669432_datamatics.jpg?disable=upscale&auto=webp&quality=60&width=960'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Women">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80" alt="Oversized Blazer" loading="lazy" />
+              <span class="category-badge">Women</span>
+            </div>
+            <div class="card-body">
+              <h5>Oversized Blazer</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Power dressing redefined — sharp shoulders, clean lines.</p>
+              <p class="price">Rs 1000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'w2', name:'Oversized Blazer', category:'Women', price:1000, image:'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Women">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=600&q=80" alt="Merino Wool Cardigan" loading="lazy" />
+              <span class="category-badge">Women</span>
+            </div>
+            <div class="card-body">
+              <h5>Merino Wool Cardigan</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Pure merino in an elevated everyday silhouette.</p>
+              <p class="price">Rs 43,400</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'w3', name:'Merino Wool Cardigan', category:'Women', price:43400, image:'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=600&q=80'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Women">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.CzdRQinttrjjc2TbketTLAAAAA?w=307&h=400&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Wide Leg Trousers" loading="lazy" />
+              <span class="category-badge">Women</span>
+            </div>
+            <div class="card-body">
+              <h5>Wide Leg Trousers</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Wide leg trousers with a comfortable high-waist fit.</p>
+              <p class="price">Rs 7000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'w4', name:'Wide Leg Trousers', category:'Women', price:7000, image:'https://tse2.mm.bing.net/th/id/OIP.CzdRQinttrjjc2TbketTLAAAAA?w=307&h=400&rs=1&pid=ImgDetMain&o=7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Kids">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://thf.bing.com/th/id/OIP.fpTmi5TFzBypy46Bw6BxzgHaHa?w=168&h=180&c=7&r=0&o=7&cb=thfc1falcon&dpr=1.5&pid=1.7&rm=3" alt="Cotton Knit Sweater" loading="lazy" />
+              <span class="category-badge">Kids</span>
+            </div>
+            <div class="card-body">
+              <h5>Cotton Knit Sweater</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">A playful knit in durable organic cotton.</p>
+              <p class="price">Rs 2000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'k1', name:'Cotton Knit Sweater', category:'Kids', price:2000, image:'https://thf.bing.com/th/id/OIP.fpTmi5TFzBypy46Bw6BxzgHaHa?w=168&h=180&c=7&r=0&o=7&cb=thfc1falcon&dpr=1.5&pid=1.7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Kids">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.oDVk-_XDH81vTQs1KXVSBwHaJg?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Denim Overalls" loading="lazy" />
+              <span class="category-badge">Kids</span>
+            </div>
+            <div class="card-body">
+              <h5>Denim Overalls</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Classic dungarees in sturdy washed denim.</p>
+              <p class="price">Rs 4000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'k2', name:'Denim Overalls', category:'Kids', price:4000, image:'https://tse2.mm.bing.net/th/id/OIP.oDVk-_XDH81vTQs1KXVSBwHaJg?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Kids">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://tse1.mm.bing.net/th/id/OIP.JJkq_q-MLvuMYWmGMoQFOwHaLH?cb=thfc1falcon&w=2160&h=3240&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Linen Romper" loading="lazy" />
+              <span class="category-badge">Kids</span>
+            </div>
+            <div class="card-body">
+              <h5>Linen Romper</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Breezy linen romper for sunny adventures.</p>
+              <p class="price">Rs 2000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'k3', name:'Linen Romper', category:'Kids', price:2000, image:'https://tse1.mm.bing.net/th/id/OIP.JJkq_q-MLvuMYWmGMoQFOwHaLH?cb=thfc1falcon&w=2160&h=3240&rs=1&pid=ImgDetMain&o=7&rm=3'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 product-card-wrap" data-category="Kids">
+          <div class="product-card">
+            <div class="img-wrap">
+              <img src="https://i5.walmartimages.com/seo/AINIYS-Kids-Winter-Coat-Lightweight-Puffer-Jacket-Packable-Zipper-Fleeve-Cotton-Hooded-Outerwear-for-Boys-And-Girls-Purple-5-Years_050fd109-81ff-4297-b896-0c92b625e66a.579d7d608dd76fc27a421178fe146f77.jpeg" alt="Puffer Jacket" loading="lazy" />
+              <span class="category-badge">Kids</span>
+            </div>
+            <div class="card-body">
+              <h5>Puffer Jacket</h5>
+              <p class="text-muted" style="font-size:0.8rem; margin-bottom:0.5rem;">Cozy puffer warmth for adventurous little ones.</p>
+              <p class="price">Rs 5000</p>
+              <button class="add-to-cart-btn" onclick="addToCart({id:'k4', name:'Puffer Jacket', category:'Kids', price:5000, image:'https://i5.walmartimages.com/seo/AINIYS-Kids-Winter-Coat-Lightweight-Puffer-Jacket-Packable-Zipper-Fleeve-Cotton-Hooded-Outerwear-for-Boys-And-Girls-Purple-5-Years_050fd109-81ff-4297-b896-0c92b625e66a.579d7d608dd76fc27a421178fe146f77.jpeg'})">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-12 col-md-4">
+          <div class="brand">4wears</div>
+          <p style="font-size:0.85rem; line-height:1.9;">Curated fashion for those who understand that style is a quiet statement.</p>
+          <div class="social-icons mt-3">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Youtube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Shop</h6>
+          <a href="shop.html">Men</a>
+          <a href="shop.html">Women</a>
+          <a href="shop.html">Kids</a>
+          <a href="shop.html">New Arrivals</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Company</h6>
+          <a href="about.html">Our Story</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Support</h6>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Size Guide</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 4wears. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
